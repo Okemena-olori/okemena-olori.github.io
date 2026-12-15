@@ -20,13 +20,19 @@ My professional journey spans customer service, aviation, project management, an
 ## Featured Projects
 
 ### 1. One Missed Bus
-A personal human-centered visual storyboard translating my own experience of missing a bus through visual narrative.
+A personal, human-centered visual storyboard that translates my experience of missing a bus into a visual narrative.
+
+[View Project ↗](https://drive.google.com/drive/folders/16Ng_2DoF9RtPS57fNdaARPHNJxDwwk6i?usp=drive_link)
 
 ### 2. John Snow Cholera Map Redesign
 An interactive redesign of John Snow's historical cholera map using spatial visualization to explore the relationship between disease outbreaks and geographic location.
 
+[View Project ↗](https://drive.google.com/drive/folders/1V9OnfJF1ypy4d1rFMo8xV7nadrCEq0_z?usp=drive_link)
+
 ### 3. Powering Africa
 An infographic exploring electricity access and renewable energy investment across Africa.
+
+[View Project ↗](https://drive.google.com/drive/folders/1KlhqEMORCvwH7hXDbKYAQadDUdQyt1Jp?usp=drive_link)
 
 ### 4. Who Powers the Future
 A scrollytelling project exploring AI-driven electricity demand, nuclear energy expansion, and workforce opportunities in Ontario.
@@ -34,10 +40,14 @@ A scrollytelling project exploring AI-driven electricity demand, nuclear energy 
 [View the live project](https://who-powers-the-future.vercel.app/)
 
 ### 5. Christmas Grocery Basket Forecast
-A business analytics project examining historical food prices and forecasting the cost of a Christmas grocery basket in Canada.
+A business analytics project that examines historical food prices and forecasts the cost of a Christmas grocery basket in Canada.
+
+[View Project ↗](https://drive.google.com/drive/folders/1Nd9F0uLauPLjM0t7fd8zmCkT0KXR3aWK?usp=sharing)
 
 ### 6. Time Series Analysis of Sales Data
 A programming project exploring historical sales trends and recurring patterns through time series analysis to forecast future demand.
+
+[View Project ↗](https://drive.google.com/drive/folders/1x6VwdiPrgjVHQBoY9IZTpv_fW68Cw2I9?usp=sharing)
 
 ## Education
 
